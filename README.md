@@ -1,4 +1,4 @@
-![Prajakta - Data Engineer](github-banner.png)
+![Prajakta - Data Engineer](Data%20Engineering%20Tech%20Banner.png)
 
 # Hi, I'm Prajakta! 👋
 

@@ -1,3 +1,5 @@
+![Prajakta - Data Engineer](github-banner.png)
+
 # Hi, I'm Prajakta! 👋
 
 ### Data Engineer | Microsoft Fabric | SQL | Python | PySpark | PostgreSQL | Power BI

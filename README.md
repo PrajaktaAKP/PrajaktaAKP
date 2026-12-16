@@ -58,3 +58,10 @@ Retail analytics project using Python, SQL, PostgreSQL, and Power BI.
 ---
 
 ⭐ Thank you for visiting my profile!
+
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=PrajaktaAKP&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=PrajaktaAKP&layout=compact&theme=tokyonight)

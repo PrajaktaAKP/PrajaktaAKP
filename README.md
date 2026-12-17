@@ -69,6 +69,8 @@ Retail analytics project using Python, SQL, PostgreSQL, and Power BI.
 
 - GitHub: My GitHub Profile
 
+- - 💼 LinkedIn: [Connect with me](www.linkedin.com/in/prajakta-pednekar-931279200)
+
 ---
 
 ⭐ Thank you for visiting my profile!
